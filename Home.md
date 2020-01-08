@@ -26,7 +26,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This is an extenstion for Mainframe Base SAS Language.
+This is an extenstion for Mainframe Base SAS Language using UA.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -41,7 +41,7 @@ Use Cases of Extension:
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It relies on UA.    
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.16  
+- CAST AIP 8.3.18  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -92,7 +92,7 @@ Simply right click the "combined group" schema and then select Manage Extensions
 ## Source preparation and analysis configuration instructions
 
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
-The source code for Easytrieve  need to be delivered with the following file extensions:
+The source code for Base SAS Programs need to be delivered with the following file extensions:
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
