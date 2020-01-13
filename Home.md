@@ -137,7 +137,7 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Easytrieve Links](https://github.com/CAST-Extend/Easytrieve-Extension/blob/master/Links.png)
+![BaseSAS Links](https://github.com/CAST-Extend/com.castsoftware.labs.basesas/blob/master/Links.png)
 
 
 <a name="rules"></a>
