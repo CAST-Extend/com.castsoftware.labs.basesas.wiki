@@ -96,10 +96,8 @@ The source code for Base SAS Programs need to be delivered with the following fi
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| Easytrieve programs  | *.ESY   | Mandatory   | 1 program per file   |
-| Easytrieve macro   | *.MAC   | Mandatory   | 1 macro per file   | 
+| BaseSAS programs  | *.SAS   | Mandatory   | 1 program per file   |
 
-*** WIP
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -130,10 +128,10 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | Program/Proc  | Proc   |  Call to Procedure  |
-| accessReadLink        | Program/proc  | Easy File   |  Read Easy File |
-| accessWriteLink        | Program/proc  | Easy File   |  Write Easy File |
-| includeLink        | Program  | Macro   |  Include Macro |
+| callLink        | Program  | Macro   |  Call to Macro|
+| useLink        | Program/macro  | SAS File   |  SAS File |
+| belongstoLink        | Program/macro  | SAS File   |  SAS File |
+| belongstoLink        | Program/macro  | SAS DATA|  SAS DATA|
 
 ** WIP
 
