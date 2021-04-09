@@ -160,3 +160,6 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+Created Pre processor python script to make it compatible with AIP Console.
