@@ -132,13 +132,15 @@ This translates to the following in CAST Enlighten: 
 | useLink        | Program/macro  | SAS File   |  SAS File |
 | belongstoLink        | Program/macro  | SAS File   |  SAS File |
 | belongstoLink        | Program/macro  | SAS DATA|  SAS DATA|
+| callLink| JCL Step  | Program/macro|  JCL to SAS Program|
+
 
 ** WIP
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 ![BaseSAS Links](https://github.com/CAST-Extend/com.castsoftware.labs.basesas/blob/master/Links.png)
-
+![JCL to BaseSAS Links](https://github.com/CAST-Extend/com.castsoftware.labs.basesas/blob/master/JCL_to_SAS_flow.JPG)
 
 <a name="rules"></a>
 ## List of quality rules
