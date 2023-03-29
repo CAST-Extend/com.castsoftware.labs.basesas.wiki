@@ -173,3 +173,8 @@ Added end_application python script to create links between JCL and SAS Programs
 
 ## Version 1.0.3 Release Notes
 Added file discoverer for automatic source code detection in console.
+
+_add the following lines in the code-scanner-config.xml file and restart console services._
+        _<discoverer extensionId="com.castsoftware.labs.zos.basesas" dmtId="saszosfilediscoverer"_
+
+                    _fileExtensions=".SAS;.sas" label="BaseSAS"/>_
