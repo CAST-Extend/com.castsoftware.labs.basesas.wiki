@@ -176,5 +176,6 @@ Added file discoverer for automatic source code detection in console.
 
 Add the following lines in the code-scanner-config.xml file and restart console services.
 
-<discoverer extensionId="com.castsoftware.labs.zos.basesas" dmtId="saszosfilediscoverer"
-fileExtensions=".SAS;.sas" label="BaseSAS"/>
+        <discoverer extensionId="com.castsoftware.labs.zos.basesas" dmtId="saszosfilediscoverer"
+
+                    fileExtensions=".SAS;.sas" label="BaseSAS"/>
