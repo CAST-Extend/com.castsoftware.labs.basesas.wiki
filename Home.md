@@ -170,3 +170,6 @@ Created Pre processor python script to make it compatible with AIP Console.
 
 ## Version 1.0.2 Release Notes
 Added end_application python script to create links between JCL and SAS Programs
+
+## Version 1.0.3 Release Notes
+Added file discoverer for automatic source code detection in console.
