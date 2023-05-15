@@ -181,5 +181,9 @@ Add the following lines in the code-scanner-config.xml file and restart console 
                     fileExtensions=".SAS;.sas" label="BaseSAS"/>
 ## Version 1.0.4 Release Notes
 Updated DMT Discoverer.
+
 ## Version 1.0.5 Release Notes
 fixed bug for linking JCL to SAS program
+
+## Version 1.0.6 Release Notes
+Updated discoverer extension version in nuspec.
