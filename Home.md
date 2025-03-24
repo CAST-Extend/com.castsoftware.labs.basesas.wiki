@@ -187,3 +187,6 @@ fixed bug for linking JCL to SAS program
 
 ## Version 1.0.6 Release Notes
 Updated discoverer extension version in nuspec.
+
+## Version 1.0.7 Release Notes
+Added Linux compatability.
